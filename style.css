@@ -1,0 +1,83 @@
+/*resetando css*/
+*{
+margin: 0;
+padding: 0;
+
+}
+body{
+    background: linear-gradient(to right, #cecece, #434343);
+    text-align: center;
+    color: white;
+    
+    
+}
+/*ajustando margin, cores e configurações*/
+
+.frases{
+margin-top: 50px;
+
+}
+h1{
+font-family: 'Lobster', cursive;
+text-shadow: 2px 2px 4px rgb(105, 245, 235);
+}
+h2{
+font-family: "Tangerine", cursive;
+font-style: italic;
+letter-spacing: 2px;
+}
+.botoes a{
+    
+    display: inline-block;
+    margin-top: 20px;
+    background-color: white;
+}
+p{
+    display: flex;
+    margin: 0 auto;
+    align-items: center;
+    width: 500px;
+
+}
+.frase-destaque{
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    text-shadow: 1px 1px 2px rgb(105, 245, 235);
+
+}
+.frase-2{
+    text-transform: uppercase;
+}
+.frase-3{
+    word-spacing: 10px;
+}
+.frase-4{
+    text-shadow: 1px 1px 2px rgb(216, 42, 199);
+}
+
+.profissao {
+
+     margin-top: 20px;
+    width: 400px;
+    height: 300px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/*efeitos*/
+.botao:hover{
+    background-color: rgb(255, 255, 255);
+    color: black;
+    font-weight: bold;
+    transform: scale(1.1);
+    text-shadow: 2px 2px 4px rgb(105, 245, 235);
+    transition:  0.3s ;
+}
+.imagem:hover img{
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(22, 67, 181, 0.4);
+    transition: 0.3s;
+}
+
